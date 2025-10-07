@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="et">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Profest Projektid OÜ</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }
+    body {
+      background-color: #ff6a00;
+      color: white;
+      font-size: 20px;
+      line-height: 1.5;
+    }
+    section {
+      height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 60px;
+    }
+    .hero {
+      background: url('https://images.unsplash.com/photo-1611269154421-4e27233ac5c7?q=80&w=765&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D') no-repeat center center/cover;
+      position: relative;
+      color: white;
+    }
+    .hero::before {
+      content: "";
+      position: absolute;
+      top: 0; left: 0;
+      width: 100%; height: 100%;
+      background-color: rgba(0, 0, 0, 0.5);
+    }
+    .hero-content {
+      position: relative;
+      z-index: 2;
+      text-align: center;
+      max-width: 800px;
+    }
+    h1 {
+      font-size: 60px;
+      margin-bottom: 20px;
+    }
+    h2 {
+      font-size: 40px;
+      margin-bottom: 20px;
+    }
+    p {
+      font-size: 22px;
+    }
+    .btn {
+      display: inline-block;
+      margin-top: 30px;
+      padding: 15px 30px;
+      font-size: 22px;
+      background-color: white;
+      color: #ff6a00;
+      text-decoration: none;
+      border-radius: 8px;
+      font-weight: bold;
+    }
+    .about, .services, .benefits, .process, .contact {
+      background-color: #ff6a00;
+    }
+    .about-content, .services-content, .benefits-content, .process-content, .contact-content {
+      display: flex;
+      justify-content: space-between;
+      gap: 40px;
+      max-width: 1200px;
+      width: 100%;
+    }
+    .about-text, .form-text, .form {
+      flex: 1;
+    }
+    .about-img, .form {
+      flex: 1;
+    }
+    .about-img img, .form img {
+      max-width: 100%;
+      border-radius: 10px;
+    }
+    ul {
+      list-style: none;
+    }
+    ul li {
+      margin-bottom: 15px;
+    }
+    .form input, .form textarea {
+      width: 100%;
+      padding: 15px;
+      margin-bottom: 20px;
+      border: none;
+      border-radius: 8px;
+      font-size: 18px;
+    }
+    .form button {
+      background-color: white;
+      color: #ff6a00;
+      padding: 15px 30px;
+      font-size: 20px;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+    }
+  </style>
+</head>
+<body>
+
+<!-- 1. Hero -->
+<section class="hero">
+  <div class="hero-content">
+    <h1>Profest Projektid OÜ</h1>
+    <p>Meie aitame ettevõtetel kasvada, leida uusi ärivõimalusi ja arendada turundusstrateegiaid, mis töötavad. Konsulteerime praktiliselt ja tulemustele suunatult.</p>
+    <a href="#contact" class="btn">Võta meiega ühendust</a>
+  </div>
+</section>
+
+<!-- 2. About -->
+<section class="about">
+  <div class="about-content">
+    <div class="about-text">
+      <h2>Kes me oleme?</h2>
+      <p>Profest Projektid OÜ on äri- ja juhtimiskonsultatsioonidele keskendunud ettevõte. Meie fookus on praktilistel lahendustel, mis loovad reaalset väärtust. Me töötame otse omanike ja juhtidega, et mõista ärilisi väljakutseid sügavuti. Meie meeskonnal on aastatepikkune kogemus turunduse, juhtimise ja protsesside optimeerimises.</p>
+    </div>
+    <div class="about-img">
+      <img src="https://plus.unsplash.com/premium_photo-1663040694649-2f6d52859cad?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mzd8fG9mZmljZSUyMHBlb3BsZXxlbnwwfHwwfHx8MA%3D%3D" alt="About us" />
+    </div>
+  </div>
+</section>
+
+<!-- 3. Services -->
+<section class="services">
+  <div class="services-content">
+    <div>
+      <h2>Meie teenused</h2>
+      <ul>
+        <li><strong>Juhtimiskonsultatsioon</strong><br/>Aitame juhtidel struktureerida meeskonda, parandada otsustusprotsesse ja suurendada efektiivsust igapäevases juhtimises.</li>
+        <li><strong>Ärinõustamine</strong><br/>Analüüsime teie ärimudelit, leiame kasvukohad ja aitame kujundada strateegia edasiseks arenguks.</li>
+        <li><strong>Turundusnõustamine</strong><br/>Loome koos töötava turundusplaani, optimeerime digiturundust ja suurendame nähtavust sihtgrupis.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- 4. Benefits -->
+<section class="benefits">
+  <div class="benefits-content">
+    <div>
+      <h2>Miks valida meid?</h2>
+      <ul>
+        <li><strong>Kohandatud lahendused</strong><br/>Iga klient on erinev – meie lähenemine põhineb teie konkreetsetel eesmärkidel ja vajadustel.</li>
+        <li><strong>Tulemustele suunatud</strong><br/>Meie fookus on reaalsel ärilisel mõjul, mitte lihtsalt nõu andmisel.</li>
+        <li><strong>Läbipaistev protsess</strong><br/>Hoiame teid kogu protsessi vältel kursis ja kaasame aktiivselt igas etapis.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- 5. Process -->
+<section class="process">
+  <div class="process-content">
+    <div>
+      <h2>Kuidas me töötame?</h2>
+      <ul>
+        <li><strong>1. Analüüs ja arusaamine</strong><br/>Kohtume kliendiga ja kaardistame ärivajadused ning hetkeolukorra.</li>
+        <li><strong>2. Strateegia ja planeerimine</strong><br/>Koostame plaani koos mõõdetavate eesmärkidega ja tähtajaga.</li>
+        <li><strong>3. Teostus ja tugi</strong><br/>Viime ellu lahendused ning pakume tuge ka pärast projekti lõppu.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- 6. Contact -->
+<section class="contact" id="contact">
+  <div class="contact-content">
+    <div class="form-text">
+      <h2>Võta meiega ühendust</h2>
+      <p>Kas oled valmis järgmise sammu astumiseks? Kirjuta meile ja leiame koos sobiva lahenduse.</p>
+      <p><strong>Aadress:</strong> Metsa tn 13-6, Riisipere alevik, 76202 Harjumaa<br/>
+      <strong>E-post:</strong> <a href="mailto:service@profestprojektid.services" style="color:white;">service@profestprojektid.services</a></p>
+    </div>
+    <div class="form">
+      <form>
+        <input type="text" name="name" placeholder="Teie nimi" required />
+        <input type="email" name="email" placeholder="Teie e-post" required />
+        <textarea name="message" rows="5" placeholder="Sõnum" required></textarea>
+        <button type="submit">Saada</button>
+      </form>
+    </div>
+  </div>
+</section>
+
+</body>
+</html>
